@@ -1,0 +1,38 @@
+Dataset Shape: (2050, 14)
+
+Missing Values:
+Crop_Type                    0
+Soil_Type                    0
+Temperature                103
+Humidity                   104
+Rainfall                     0
+Soil_Moisture                0
+pH_Level                   104
+Nitrogen_Level               0
+Phosphorus_Level             0
+Potassium_Level              0
+Irrigation_Type              0
+Pesticide_Used               0
+Previous_Yield_MT            0
+Pest_Disease_Occurrence      0
+
+Data Types:
+Crop_Type                      str
+Soil_Type                      str
+Temperature                float64
+Humidity                   float64
+Rainfall                   float64
+Soil_Moisture              float64
+pH_Level                   float64
+Nitrogen_Level             float64
+Phosphorus_Level           float64
+Potassium_Level            float64
+Irrigation_Type                str
+Pesticide_Used               int64
+Previous_Yield_MT          float64
+Pest_Disease_Occurrence      int64
+
+Target Distribution:
+Pest_Disease_Occurrence
+0    1795
+1     255
